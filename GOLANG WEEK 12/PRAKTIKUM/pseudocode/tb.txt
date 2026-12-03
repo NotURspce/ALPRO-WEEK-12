@@ -1,0 +1,17 @@
+program Parkir
+kamus   
+    jam, jumlah, total, biaya : integer
+
+Algoritma
+    imput(jam)
+    while jam != 0 do   
+        biaya <- jam * 2000
+        if jam >= 5 then
+            biaya = biaya - 2000
+        endif
+        total <- total + biaya 
+        jumlah <- jumlah + 1
+        input(jam)
+    endwhile
+    output(jumlah, total)
+endprogram

@@ -1,0 +1,16 @@
+program pola_b
+kamus
+    x, j, k : integer
+algoritma
+    input(x)
+    for j = 1 to x do
+        for k = 1 to x do
+            if j == 1 or j == x or k == 1 or k == x then
+                output(j, " ")
+            else
+                output("  ")
+            endif
+        endfor
+        {pindah baris}
+    endfor
+endprogram

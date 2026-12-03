@@ -1,0 +1,29 @@
+program temperatur
+kamus
+    t, prev, tertinggi, terendah, jumlah, banyak : integer
+    rata : real
+algoritma
+    input(t)
+    tertinggi = t
+    terendah = t
+    jumlah = t
+    banyak = 1
+    prev = t
+    input(t)
+    while not (t == 0 and prev == 0) do
+        if t > tertinggi then
+            tertinggi = t
+        endif
+        if t < terendah then
+            terendah = t
+        endif
+        jumlah = jumlah + t
+        banyak = banyak + 1
+        prev = t
+        input(t)
+    endwhile
+    rata = jumlah / banyak
+    output(tertinggi)
+    output(terendah)
+    output(rata)
+endprogram

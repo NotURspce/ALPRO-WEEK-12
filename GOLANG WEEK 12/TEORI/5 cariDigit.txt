@@ -1,0 +1,15 @@
+program cari_digit
+kamus
+    x, n : integer
+    ketemu : boolean
+algoritma
+    input(x, n)
+    ketemu = false
+    while n > 0 do
+        if n mod 10 == x then
+            ketemu = true
+        endif
+        n = n div 10
+    endwhile
+    output(ketemu)
+endprogram

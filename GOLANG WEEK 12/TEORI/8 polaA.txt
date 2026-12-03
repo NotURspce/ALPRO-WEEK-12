@@ -1,0 +1,12 @@
+program pola_a
+kamus
+    x, j, k : integer
+algoritma
+    input(x)
+    for j = 1 to x do
+        for k = 1 to x do
+            output(k, " ")
+        endfor
+        {pindah baris}
+    endfor
+endprogram

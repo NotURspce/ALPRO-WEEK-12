@@ -1,0 +1,14 @@
+program Planet
+kamus   
+    status : string
+    durasi, jumlahBadai, totalDurasi : integer
+Algoritma   
+    input(status, durasi)
+    while status == "Strom" do 
+        jumlahBadai <- jumlahBadai + 1
+        totalDurasi <- totalDurasi + durasi
+        input(status, durasi)
+    endwhile
+    output("Total strom =", jumlahBadai)
+    output("total durasi =", totalDurasi, "minutes")
+endprogram

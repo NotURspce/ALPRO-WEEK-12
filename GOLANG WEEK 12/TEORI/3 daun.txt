@@ -1,0 +1,15 @@
+program daun
+kamus
+    n, j, lebar, terbesar : integer
+algoritma
+    input(n)
+    input(lebar)
+    terbesar = lebar
+    for j = 2 to n do
+        input(lebar)
+        if lebar > terbesar then
+            terbesar = lebar
+        endif
+    endfor
+    output(terbesar)
+endprogram

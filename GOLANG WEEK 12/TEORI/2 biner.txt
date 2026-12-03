@@ -1,0 +1,17 @@
+program biner
+kamus
+    n, sisa : integer
+    hasil : string
+algoritma
+    input(n)
+    hasil = ""
+    if n == 0 then
+        hasil = "0"
+    endif
+    while n > 0 do
+        sisa = n mod 2
+        hasil = sisa + hasil
+        n = n div 2
+    endwhile
+    output(hasil)
+endprogram

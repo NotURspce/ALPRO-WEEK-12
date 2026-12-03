@@ -1,0 +1,15 @@
+program tabungan
+kamus
+    target, jumlahTabungan, jumlahHari, nabung : int
+Algoritma
+    jumlahTabungan <- 0
+    jumlahHari <- 0
+    input (target)
+    while (jumlahTabungan < target) do
+        input (nabung)
+        jumlahTabungan <- jumlahTabungan + nabung
+        jumlahHari <- jumlahHari + 1
+    endwhile
+    output (jumlahTabungan)
+    output (jumlahHari)
+endprogram

@@ -1,0 +1,13 @@
+program prima
+kamus
+    x, j, jumlah : integer
+algoritma
+    input(x)
+    jumlah = 0
+    for j = 1 to x do
+        if x mod j == 0 then
+            jumlah = jumlah + 1
+        endif
+    endfor
+    output(jumlah == 2)
+endprogram

@@ -1,0 +1,15 @@
+program Paket
+kamus   
+    berat, total, jumlah : integer
+Algoritma
+    while jumlah < 3 and total < 50 do 
+        input(berat)
+        total <- total + berat
+        jumlah <- jumlah + 1
+    endwhile
+    if total >= 50 then
+        output(jumlah, total, "Target tercapai")
+    else 
+        output(jumlah, total, "Target belum tercapai")
+    endif 
+endprogram

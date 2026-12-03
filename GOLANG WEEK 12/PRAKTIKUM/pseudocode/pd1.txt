@@ -1,0 +1,15 @@
+program transaksi_kantin
+kamus
+    hargaMakanan, jumlah : int
+Algoritma
+    jumlah <- 0
+    input (hargaMakanan)
+    while (hargaMakanan != 0) do
+        jumlah <- jumlah + hargaMakanan
+        input (hargaMakanan)
+    endwhile
+    if (jumlah >= 100000) then
+        jumlah <- jumlah * 90 / 100
+    endif
+    output (jumlah)
+endprogram
